@@ -25,3 +25,5 @@ Commit the changes; wait for the Pages deployment; then test video and audio
 on a phone before sending the link to a school.
 
 V7: Visual walkthrough controls moved above the stage; progress, pause/resume/replay and separate narrated media controls. All six visual lessons tested in Chromium at desktop and mobile viewports using embedded HTML. Narrated video coverage is unchanged.
+
+V8 audio update: Six visual lesson narrations synchronized with four scene cues each; six additional interactive lab narrations. Four existing narrated videos retained. All audio is local, Arabic with English terms; audio-only guidance is not a new video. Narration was synthesized from the approved voice model.
