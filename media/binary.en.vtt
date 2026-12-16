@@ -1,0 +1,25 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:03.280
+Now that we know the binary system,
+
+00:00:03.400 --> 00:00:07.920
+how do we convert to decimal? Look at this example.
+
+00:00:07.960 --> 00:00:13.440
+Four positions: 1, 2, 4, and 8, from right to left.
+
+00:00:13.560 --> 00:00:17.280
+Our binary number is 1101.
+
+00:00:17.360 --> 00:00:22.640
+A 1 contributes its place value; a 0 contributes nothing.
+
+00:00:22.680 --> 00:00:25.520
+We have eight plus four plus one.
+
+00:00:25.600 --> 00:00:27.520
+What is the result? Thirteen.
+
+00:00:28.480 --> 00:00:32.200
+Now try representing ten in binary.

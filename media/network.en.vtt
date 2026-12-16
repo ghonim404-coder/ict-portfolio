@@ -1,0 +1,25 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:03.840
+Imagine we are in the school computer lab.
+
+00:00:03.880 --> 00:00:09.280
+A switch connects devices in a local network.
+
+00:00:09.440 --> 00:00:16.720
+A router forwards data between different networks.
+
+00:00:16.840 --> 00:00:23.760
+DNS helps resolve a website name to an IP address.
+
+00:00:23.800 --> 00:00:26.560
+Each has a different role.
+
+00:00:26.720 --> 00:00:32.160
+If two devices in the same LAN communicate through a switch,
+
+00:00:32.240 --> 00:00:34.240
+must the data travel over the internet?
+
+00:00:35.520 --> 00:00:37.630
+No, it does not.

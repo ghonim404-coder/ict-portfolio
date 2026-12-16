@@ -1,0 +1,37 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:05.760
+Let us sort some numbers using bubble sort.
+
+00:00:05.840 --> 00:00:11.680
+We have 7, 2, 5 and 1. Sort them in ascending order.
+
+00:00:11.760 --> 00:00:15.040
+Start at the left and compare adjacent numbers.
+
+00:00:15.120 --> 00:00:17.920
+If the left number is greater, swap them.
+
+00:00:18.000 --> 00:00:20.720
+7 is greater than 2, so swap.
+
+00:00:20.800 --> 00:00:23.600
+Compare 7 and 5, and swap.
+
+00:00:23.680 --> 00:00:25.280
+Do the same with 1.
+
+00:00:25.320 --> 00:00:27.920
+The largest number is now at the end.
+
+00:00:28.000 --> 00:00:30.960
+Repeat on the unsorted part of the list.
+
+00:00:31.040 --> 00:00:35.440
+The sorted list is 1, 2, 5, 7.
+
+00:00:35.600 --> 00:00:38.960
+Do equal values need to be swapped?
+
+00:00:39.600 --> 00:00:40.900
+No, they do not.

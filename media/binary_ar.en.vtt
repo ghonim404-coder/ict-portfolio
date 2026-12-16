@@ -1,0 +1,40 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:03.680
+Hello everyone. I hope you are doing well.
+
+00:00:03.760 --> 00:00:08.880
+Today we will learn about the binary system.
+
+00:00:09.040 --> 00:00:11.280
+What is the binary system?
+
+00:00:11.320 --> 00:00:18.320
+The decimal system uses ten digits, from zero to nine.
+
+00:00:18.400 --> 00:00:22.400
+Binary uses only two digits: zero and one.
+
+00:00:22.480 --> 00:00:26.320
+Think of a light switch in a room.
+
+00:00:26.400 --> 00:00:28.720
+The light is either on or off.
+
+00:00:28.760 --> 00:00:31.920
+We can represent these two states using 0 and 1.
+
+00:00:32.000 --> 00:00:34.480
+On is 1. Off is 0.
+
+00:00:34.640 --> 00:00:37.760
+Each binary digit is called a bit.
+
+00:00:37.840 --> 00:00:41.280
+Eight bits make one byte.
+
+00:00:41.360 --> 00:00:44.240
+How many bits are in two bytes?
+
+00:00:44.480 --> 00:00:46.440
+Sixteen bits. Understood?
