@@ -1,0 +1,16 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:05.800
+Compare neighboring numbers. Swap them if the left number is larger.
+
+00:00:05.800 --> 00:00:12.300
+Seven is bigger than two. Swap them. Then compare seven and five.
+
+00:00:12.300 --> 00:00:18.700
+Seven is bigger than five. Swap them. Then swap seven and one.
+
+00:00:18.700 --> 00:00:24.600
+Seven reaches the end. Repeat passes until the other numbers are sorted.
+
+00:00:24.600 --> 00:00:30.000
+Now the list is sorted: one, two, five, seven.

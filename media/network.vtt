@@ -1,0 +1,10 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:04.300
+A switch connects devices inside a local network.
+
+00:00:04.300 --> 00:00:08.600
+A router forwards packets between different networks.
+
+00:00:08.600 --> 00:00:16.000
+D N S resolves a name to an I P address. A failed router may not stop local communication.
